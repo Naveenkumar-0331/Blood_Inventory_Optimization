@@ -1,0 +1,3 @@
+Component,Shelf_Life_Days,Holding_Cost_per_Unit_per_Day,Shortage_Penalty_Emergency,Shortage_Penalty_Regular,Wastage_Cost_per_Unit,Storage_Capacity
+RBC,42,2.87,109.01,42.32,22.19,400
+Platelet,5,3.66,113.12,50.87,28.93,120
